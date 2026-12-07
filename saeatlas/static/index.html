@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAE Feature Atlas</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="bar">
+  <div class="brand">
+    <span class="mark">&#9638;</span>
+    <div>
+      <h1>Feature Atlas</h1>
+      <p id="meta" class="sub">loading&hellip;</p>
+    </div>
+  </div>
+  <button id="theme" class="ghost" title="Toggle light/dark">Theme</button>
+</header>
+
+<main class="layout">
+  <aside class="list">
+    <div class="controls">
+      <input id="q" type="search" placeholder="Search token, e.g. ' Paris'" autocomplete="off">
+      <select id="sort">
+        <option value="density">Most frequent</option>
+        <option value="concentration">Most token-specific</option>
+        <option value="max_act">Largest activation</option>
+        <option value="id">Feature id</option>
+      </select>
+    </div>
+    <p id="count" class="sub"></p>
+    <ol id="features"></ol>
+    <button id="more" class="ghost wide">Load more</button>
+  </aside>
+
+  <section class="detail" id="detail">
+    <p class="empty">Select a feature on the left.</p>
+  </section>
+</main>
+
+<template id="detail-tpl">
+  <div class="head">
+    <h2>Feature <span data-k="id"></span></h2>
+    <dl class="stats">
+      <div><dt>Density</dt><dd data-k="density"></dd></div>
+      <div><dt>Max activation</dt><dd data-k="max_act"></dd></div>
+      <div><dt>Token concentration</dt><dd data-k="conc"></dd></div>
+    </dl>
+  </div>
+  <div class="logits">
+    <div><h3>Promotes</h3><div class="chips up" data-k="up"></div></div>
+    <div><h3>Suppresses</h3><div class="chips down" data-k="down"></div></div>
+  </div>
+  <h3>Top activating contexts <span class="sub">(held-out WikiText-2)</span></h3>
+  <ol class="examples" data-k="examples"></ol>
+  <form class="steer" data-k="steer">
+    <h3>Steer GPT-2 with this feature</h3>
+    <div class="row">
+      <input name="prompt" value="I went to the" maxlength="400">
+      <label>&alpha; <input name="alpha" type="number" value="20" step="5" min="-200" max="200"></label>
+      <button type="submit">Generate</button>
+    </div>
+    <div class="steer-out"></div>
+  </form>
+</template>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
