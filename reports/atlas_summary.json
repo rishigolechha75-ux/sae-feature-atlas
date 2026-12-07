@@ -1,0 +1,38 @@
+{
+  "sae": "topk_k32",
+  "held_out_tokens": 198501,
+  "n_features": 6144,
+  "alive_on_held_out": 6144,
+  "density_median": 0.002347595226220523,
+  "features_density_gt_10pct": 13,
+  "features_density_lt_0.01pct": 2,
+  "token_concentration_median": 0.583,
+  "features_single_token_ge_0.9": 1827,
+  "densest": [
+    {
+      "id": 1011,
+      "density": 0.4484360280300855,
+      "top_token": " Civil"
+    },
+    {
+      "id": 2940,
+      "density": 0.42494496249389174,
+      "top_token": " Pagan"
+    },
+    {
+      "id": 2405,
+      "density": 0.4184563301948101,
+      "top_token": " Scientology"
+    },
+    {
+      "id": 4423,
+      "density": 0.34945415892111376,
+      "top_token": "nd"
+    },
+    {
+      "id": 4459,
+      "density": 0.19507206512813538,
+      "top_token": " highway"
+    }
+  ]
+}

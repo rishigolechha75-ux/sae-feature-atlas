@@ -1,0 +1,342 @@
+{
+  "sae": "topk_k32",
+  "scales_in_units_of_feature_max_activation": [
+    0.0,
+    2.0,
+    4.0,
+    8.0
+  ],
+  "prompts": [
+    "The next thing I remember is",
+    "In the morning we",
+    "According to the report,",
+    "She looked at the",
+    "It was not until",
+    "My favourite part was"
+  ],
+  "samples_per_prompt": 2,
+  "new_tokens": 24,
+  "n_features": 10,
+  "hit_rate": {
+    "feature@0.0": 0.08333333333333333,
+    "feature@2.0": 0.24166666666666667,
+    "feature@4.0": 0.2,
+    "feature@8.0": 0.31666666666666665,
+    "random@0.0": 0.08333333333333333,
+    "random@2.0": 0.09166666666666666,
+    "random@4.0": 0.09166666666666666,
+    "random@8.0": 0.05
+  },
+  "features": [
+    {
+      "id": 2222,
+      "top_token": " episode",
+      "targets": [
+        " episode",
+        " cinematic",
+        " subtitles",
+        " finale",
+        " parody",
+        " narration"
+      ],
+      "rates": {
+        "feature@0.0": 0.0,
+        "random@0.0": 0.0,
+        "feature@2.0": 0.08333333333333333,
+        "random@2.0": 0.0,
+        "feature@4.0": 0.0,
+        "random@4.0": 0.0,
+        "feature@8.0": 0.0,
+        "random@8.0": 0.0
+      },
+      "example": {
+        "feature@0.0": "The next thing I remember is when I opened the lid and I saw that the light came out the other side of the box and I was like oh",
+        "feature@2.0": "The next thing I remember is when I go back to the beginning. In the middle, I'm going to say that the voice comes with two lyrics",
+        "random@2.0": "The next thing I remember is when I heard about the kids I loved coming out of school, the kids who have been helping me with my journey and",
+        "feature@4.0": "The next thing I remember is when I first comes out with \"I,\" which actually is the song. (I do the voice with the two lyrics",
+        "random@4.0": "The next thing I remember is someone gets to say \"how to write a blog about writing some people about creating smart people that will give them ideas on",
+        "feature@8.0": "The next thing I remember is when the music with \"the intro. \" \" \"I \" the Intro (I \" the voice with the video \"",
+        "random@8.0": "The next thing I remember is someone gets people about smart people to a pod about people about people people about people people about the crew members which she knows"
+      }
+    },
+    {
+      "id": 3553,
+      "top_token": " served",
+      "targets": [
+        " served",
+        " stint",
+        " cler",
+        " bachelor",
+        "inguished",
+        " Married"
+      ],
+      "rates": {
+        "feature@0.0": 0.0,
+        "random@0.0": 0.0,
+        "feature@2.0": 0.5,
+        "random@2.0": 0.0,
+        "feature@4.0": 0.08333333333333333,
+        "random@4.0": 0.0,
+        "feature@8.0": 0.25,
+        "random@8.0": 0.0
+      },
+      "example": {
+        "feature@0.0": "The next thing I remember is when I opened the lid and I saw that the light came out the other side of the box and I was like oh",
+        "feature@2.0": "The next thing I remember is when he was a student at Harvard. In the early 1970s, he was married to the late Robert T. Lee",
+        "random@2.0": "The next thing I remember is when I opened the lid, I found a couple of small pieces of material (I do not see any difference in the",
+        "feature@4.0": "The next thing I remember is his two tours under the former U.S. Naval Post, the business and he is currently focused with the business and",
+        "random@4.0": "The next thing I remember is, I think they have the design. I have not sold, the business, have that that's not going in,",
+        "feature@8.0": "The next thing I remember is his two corporate offices of his business law and many a before the former business in he as the former with his special special",
+        "random@8.0": "The next thing I remember is, I handfihh, mode,f,f,c,c,d,f,d,f"
+      }
+    },
+    {
+      "id": 1275,
+      "top_token": " War",
+      "targets": [
+        " War",
+        "™",
+        " onward",
+        " onwards",
+        " Museum",
+        "®,"
+      ],
+      "rates": {
+        "feature@0.0": 0.0,
+        "random@0.0": 0.0,
+        "feature@2.0": 0.0,
+        "random@2.0": 0.0,
+        "feature@4.0": 0.0,
+        "random@4.0": 0.0,
+        "feature@8.0": 0.0,
+        "random@8.0": 0.0
+      },
+      "example": {
+        "feature@0.0": "The next thing I remember is when I opened the lid and I saw that the light came out the other side of the box and I was like oh",
+        "feature@2.0": "The next thing I remember is when I heard about the movie to. In the early days, the only movies he did that were real were. I",
+        "random@2.0": "The next thing I remember is when I opened the door and I was sitting there listening to some great material. Unfortunately, the music wasn't very good",
+        "feature@4.0": "The next thing I remember is when I. were, in 1988. In the early, as in, (I) when. And during, and",
+        "random@4.0": "The next thing I remember is when I am doing the house to the rest of the evening, the night (she tries the case with the night.",
+        "feature@8.0": "The next thing I remember is, of. and of. to. and of. —, during. (. of. and of. (.",
+        "random@8.0": "The next thing I remember is, her, [, not to the night. when, though, the, and, the, with the, and"
+      }
+    },
+    {
+      "id": 577,
+      "top_token": " stage",
+      "targets": [
+        " stage",
+        " courtyard",
+        " shack",
+        " unnoticed",
+        " where",
+        " aisle"
+      ],
+      "rates": {
+        "feature@0.0": 0.08333333333333333,
+        "random@0.0": 0.08333333333333333,
+        "feature@2.0": 0.0,
+        "random@2.0": 0.0,
+        "feature@4.0": 0.0,
+        "random@4.0": 0.0,
+        "feature@8.0": 0.0,
+        "random@8.0": 0.0
+      },
+      "example": {
+        "feature@0.0": "The next thing I remember is when I opened the lid and I saw that the light came out the other side of the box and I was like oh",
+        "feature@2.0": "The next thing I remember is, I was doing the last thing. I was not really thinking about anything. I didn't hear any noise, I",
+        "random@2.0": "The next thing I remember is when I heard about the following day. In the early afternoon, the next morning he told the crew that he was on",
+        "feature@4.0": "The next thing I remember is, I and the last person to. and I looked, I didn. and he with the coach with the coach and",
+        "random@4.0": "The next thing I remember is when I heard about the following to the class. I thought it was in the last time the day with the week.",
+        "feature@8.0": "The next thing I remember is,, to with, and to...,,, to., and with the and with with, and",
+        "random@8.0": "The next thing I remember is when, in the last part to a member of its members, the in members spoke with the members with its leaders on"
+      }
+    },
+    {
+      "id": 462,
+      "top_token": " Scientology",
+      "targets": [
+        " Scientology",
+        ".",
+        "'s",
+        " in",
+        "-",
+        " experien"
+      ],
+      "rates": {
+        "feature@0.0": 0.75,
+        "random@0.0": 0.75,
+        "feature@2.0": 0.9166666666666666,
+        "random@2.0": 0.9166666666666666,
+        "feature@4.0": 1.0,
+        "random@4.0": 0.9166666666666666,
+        "feature@8.0": 1.0,
+        "random@8.0": 0.5
+      },
+      "example": {
+        "feature@0.0": "The next thing I remember is when I opened the lid and I saw that the light came out the other side of the box and I was like oh",
+        "feature@2.0": "The next thing I remember is when I opened the box. I was sitting there for about an hour. I have to call some friends. They said",
+        "random@2.0": "The next thing I remember is when I opened the door to my room, I looked at the door to my room, the door opened and it was",
+        "feature@4.0": "The next thing I remember is when I was introduced to the music. Some of the tunes are the work of the music community. And the work of",
+        "random@4.0": "The next thing I remember is when I was back at the time. In the early days, the mayor would have been the most prominent presence in the",
+        "feature@8.0": "The next thing I remember is that I. the company. to. be. its. the following about its. as the company. its. on",
+        "random@8.0": "The next thing I remember is when I had the time before I could be really busy, I would do this and do the whole time, so I"
+      }
+    },
+    {
+      "id": 2195,
+      "top_token": " Japanese",
+      "targets": [
+        " Japanese",
+        " colonists",
+        "ized",
+        " settlers",
+        " interference",
+        " Imperial"
+      ],
+      "rates": {
+        "feature@0.0": 0.0,
+        "random@0.0": 0.0,
+        "feature@2.0": 0.0,
+        "random@2.0": 0.0,
+        "feature@4.0": 0.3333333333333333,
+        "random@4.0": 0.0,
+        "feature@8.0": 0.8333333333333334,
+        "random@8.0": 0.0
+      },
+      "example": {
+        "feature@0.0": "The next thing I remember is when I opened the lid and I saw that the light came out the other side of the box and I was like oh",
+        "feature@2.0": "The next thing I remember is that I had brought the sailors to the sea ships, who sailors also sailors, and as the Indians did not give them",
+        "random@2.0": "The next thing I remember is someone comes to the person's attention. In the middle of the chase, I have to run into a lot of space",
+        "feature@4.0": "The next thing I remember is, imperialism power supremacy domination domination domination. armies rule rule rule rule rule rule rule rule rule imperialism and slavery rule slavery and",
+        "random@4.0": "The next thing I remember is to go to be sent out to be be a bit confused, the next turn ends up the following response.\"\n\n",
+        "feature@8.0": "The next thing I remember is, imperialism and conquest domination domination possession religion armies rule rule rule conqu raids raids influence and conquest domination religion captives burial homes conqu",
+        "random@8.0": "The next thing I remember is...\" - [ [l) fl. - - - - - fl up - - - - -  - ~...\""
+      }
+    },
+    {
+      "id": 4637,
+      "top_token": " died",
+      "targets": [
+        " died",
+        " coroner",
+        " autopsy",
+        "mortem",
+        " :(",
+        " pneumonia"
+      ],
+      "rates": {
+        "feature@0.0": 0.0,
+        "random@0.0": 0.0,
+        "feature@2.0": 0.25,
+        "random@2.0": 0.0,
+        "feature@4.0": 0.0,
+        "random@4.0": 0.0,
+        "feature@8.0": 0.0,
+        "random@8.0": 0.0
+      },
+      "example": {
+        "feature@0.0": "The next thing I remember is when I opened the lid and I saw that the light came out the other side of the box and I was like oh",
+        "feature@2.0": "The next thing I remember is from a brainfib of cancer. In September 2014, in the United States of a car at home.\n\n",
+        "random@2.0": "The next thing I remember is that I heard the first sounds to the first sound when the sounds came over (I do not remember)\n\nF",
+        "feature@4.0": "The next thing I remember is from of fighting May of 2006 to of a long of at home in in of at tragically the following of in May 2013",
+        "random@4.0": "The next thing I remember is, A. [L] to. L. during, black to in ( first) in under under during, on",
+        "feature@8.0": "The next thing I remember is at tragically fighting aged of at aged. due at complications at tragically in in in at tragically in at tragically aged in tragically",
+        "random@8.0": "The next thing I remember is, her to [ first) to. from long during, by during in ( first) in under under during, respectively"
+      }
+    },
+    {
+      "id": 5618,
+      "top_token": " battle",
+      "targets": [
+        " battle",
+        "fighting",
+        " waged",
+        " raged",
+        "rior",
+        " battles"
+      ],
+      "rates": {
+        "feature@0.0": 0.0,
+        "random@0.0": 0.0,
+        "feature@2.0": 0.25,
+        "random@2.0": 0.0,
+        "feature@4.0": 0.0,
+        "random@4.0": 0.0,
+        "feature@8.0": 0.0,
+        "random@8.0": 0.0
+      },
+      "example": {
+        "feature@0.0": "The next thing I remember is when I opened the lid and I saw that the light came out the other side of the box and I was like oh",
+        "feature@2.0": "The next thing I remember is when I had back against against to. In the last, I spent over twenty years with the dragon with my two heroes",
+        "random@2.0": "The next thing I remember is, thinking, \"Oh, you. That's not good enough to replace you. He's not good enough for a",
+        "feature@4.0": "The next thing I remember is to to to back against against to.. against for. against to for for against with the for with for for on",
+        "random@4.0": "The next thing I remember is, he's doing good again to write that again, who, you, having he do that again with 18 six on",
+        "feature@8.0": "The next thing I remember is toantant backantant to.ant againstantant againstant over-antant spiritant with spiritant against",
+        "random@8.0": "The next thing I remember is, again again with of again to again again again for again again again for having again with the again with going again having"
+      }
+    },
+    {
+      "id": 2977,
+      "top_token": " Australian",
+      "targets": [
+        " Australian",
+        " Government",
+        " government",
+        " electorate",
+        " Defence",
+        " Parliament"
+      ],
+      "rates": {
+        "feature@0.0": 0.0,
+        "random@0.0": 0.0,
+        "feature@2.0": 0.4166666666666667,
+        "random@2.0": 0.0,
+        "feature@4.0": 0.3333333333333333,
+        "random@4.0": 0.0,
+        "feature@8.0": 1.0,
+        "random@8.0": 0.0
+      },
+      "example": {
+        "feature@0.0": "The next thing I remember is when I opened the lid and I saw that the light came out the other side of the box and I was like oh",
+        "feature@2.0": "The next thing I remember is that I had to start playing to a much smaller audience. I hope that I'll do the same with my children on",
+        "random@2.0": "The next thing I remember is when I opened the box, I found a long box containing some kind of book and a few pieces of paper, I",
+        "feature@4.0": "The next thing I remember is Olympic football team national team soccer team. Olympic football media newspaper, football rugby league football football national teams football national team economy",
+        "random@4.0": "The next thing I remember is when I am a fresh question to try then, then, is the use of the time that time is before, space",
+        "feature@8.0": "The next thing I remember is Olympic football capital National Government Government Government Government Government Defence Defence Defence National Capital Senate Government Government Parliament Government Sent Armed Association Defence Defence",
+        "random@8.0": "The next thing I remember is, do, first, is to.p) fix project, first, fix, do, fix, do, space"
+      }
+    },
+    {
+      "id": 937,
+      "top_token": " German",
+      "targets": [
+        " German",
+        "istani",
+        " Commonwealth",
+        " universities",
+        " Universities",
+        "apolis"
+      ],
+      "rates": {
+        "feature@0.0": 0.0,
+        "random@0.0": 0.0,
+        "feature@2.0": 0.0,
+        "random@2.0": 0.0,
+        "feature@4.0": 0.25,
+        "random@4.0": 0.0,
+        "feature@8.0": 0.08333333333333333,
+        "random@8.0": 0.0
+      },
+      "example": {
+        "feature@0.0": "The next thing I remember is when I opened the lid and I saw that the light came out the other side of the box and I was like oh",
+        "feature@2.0": "The next thing I remember is when I opened my eyes and I remembered that I looked at the back of my lips as the head opened my eyes and",
+        "random@2.0": "The next thing I remember is, I had no idea what to do. I actually ended up the only (former) fan. And no, I",
+        "feature@4.0": "The next thing I remember is, man, they governments citizens and the state is not really known or even their state law is equivalent with Hebrew and so",
+        "random@4.0": "The next thing I remember is, only people with \"legs. Some were actually, some didn't (as you were just \"legs)",
+        "feature@8.0": "The next thing I remember is government football football football Football football football football football football football football Football football football football football football football football football football football football",
+        "random@8.0": "The next thing I remember is, only people with \"new to. In \" not, \" \" \" ( \" \" the \" \" ..., \""
+      }
+    }
+  ]
+}
