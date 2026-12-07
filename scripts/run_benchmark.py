@@ -10,12 +10,15 @@ Run after `python -m saeatlas.cli harvest`.
 from __future__ import annotations
 
 import argparse
+import sys
 import json
 import platform
 import time
 from pathlib import Path
 
 import torch
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from saeatlas import model as M
 from saeatlas.baselines import PCATopK, PCATruncate
