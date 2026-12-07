@@ -23,6 +23,14 @@ from saeatlas import model as M  # noqa: E402
 from saeatlas.atlas import load_atlas  # noqa: E402
 from saeatlas.sae import SparseAutoencoder  # noqa: E402
 
+# Function words appear in almost any continuation, so they say nothing about
+# steering; restrict to content words.
+STOPWORDS = set(
+    "the a an and or but was were is are be been his her their its this that these those with from "
+    "for into also not had has have which who what when where after before over under than then "
+    "there they them some such only other more most very about would could should will".split()
+)
+
 PROMPTS = [
     "The next thing I remember is",
     "In the morning we",
@@ -59,7 +67,7 @@ def main() -> None:
     cands = [
         f for f in atlas["features"]
         if f["density"] > 2e-4 and f["token_concentration"] >= 0.75 and len(f["top_token"].strip()) >= 3
-        and f["top_token"].strip().isalpha()
+        and f["top_token"].strip().isalpha() and f["top_token"].strip().lower() not in STOPWORDS
     ]
     cands.sort(key=lambda f: -f["density"])
     chosen = cands[: args.n_features]

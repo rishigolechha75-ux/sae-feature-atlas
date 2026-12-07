@@ -76,7 +76,7 @@ async function openFeature(id) {
     ex.tokens.forEach((t, i) => {
       const s = document.createElement("span");
       s.className = "tok" + (i === ex.focus ? " focus" : "");
-      s.textContent = t;
+      s.textContent = t.replace(/\n/g, "\u21b5");
       const w = Math.min(1, Math.max(0, ex.acts[i] / (f.max_act || 1)));
       if (w > 0) s.style.background = `rgba(var(--hl), ${0.12 + 0.7 * w})`;
       s.title = `activation ${ex.acts[i].toFixed(2)}`;
