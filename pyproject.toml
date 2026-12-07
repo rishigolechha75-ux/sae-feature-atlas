@@ -1,0 +1,19 @@
+[project]
+name = "sae-feature-atlas"
+version = "0.1.0"
+description = "Sparse autoencoders trained from scratch on GPT-2 residual activations, with evaluation and a feature browser"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[project.scripts]
+sae-atlas = "saeatlas.cli:main"
+
+[tool.setuptools]
+packages = ["saeatlas"]
+
+[tool.setuptools.package-data]
+saeatlas = ["static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
