@@ -23,6 +23,9 @@ class SyntheticSpec:
     noise_std: float = 0.01
     n_samples: int = 200_000
     seed: int = 0
+    # Seed for the samples; None reuses ``seed``. Set it differently to draw a
+    # held-out set from the same dictionary.
+    sample_seed: int | None = None
 
 
 def make_dataset(spec: SyntheticSpec) -> tuple[torch.Tensor, torch.Tensor]:
@@ -37,6 +40,8 @@ def make_dataset(spec: SyntheticSpec) -> tuple[torch.Tensor, torch.Tensor]:
     g = torch.Generator().manual_seed(1_000_003 + spec.seed)
     D = torch.randn(spec.n_features, spec.d, generator=g)
     D = D / D.norm(dim=1, keepdim=True)
+    if spec.sample_seed is not None:
+        g = torch.Generator().manual_seed(2_000_003 + spec.sample_seed)
     p = spec.mean_active / spec.n_features
     mask = torch.rand(spec.n_samples, spec.n_features, generator=g) < p
     mags = torch.empty(spec.n_samples, spec.n_features).exponential_(1.0, generator=g) + 0.5

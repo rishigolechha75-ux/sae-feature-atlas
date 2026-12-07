@@ -149,3 +149,10 @@ def test_reconstruct_stats_matches_direct():
     assert torch.allclose(rec, sae.reconstruct_raw(x), atol=1e-5)
     assert int(counts.sum()) == int((sae.encode(x * 0.5) != 0).sum())
     assert mean_l0 <= 3
+
+
+def test_synthetic_heldout_shares_dictionary():
+    a, da = make_dataset(SyntheticSpec(n_samples=1000))
+    b, db = make_dataset(SyntheticSpec(n_samples=1000, sample_seed=7))
+    assert torch.equal(da, db)
+    assert not torch.allclose(a, b)
